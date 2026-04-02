@@ -1,0 +1,27 @@
+{
+  "name": "hedera-crowdfunding-platform",
+  "version": "1.0.0",
+  "description": "Decentralized crowdfunding platform built on Hedera Hashgraph",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd contracts && npm install && cd ../backend && npm install && cd ../frontend && npm install",
+    "dev:contracts": "cd contracts && npm run compile",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test:contracts": "cd contracts && npm test",
+    "deploy:contracts": "cd contracts && npm run deploy"
+  },
+  "keywords": [
+    "hedera",
+    "crowdfunding",
+    "blockchain",
+    "hashgraph",
+    "smart-contracts"
+  ],
+  "author": "Qriocity",
+  "license": "MIT",
+  "dependencies": {
+    "@hashgraph/sdk": "^2.76.0",
+    "dotenv": "^17.2.3"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "hedera-crowdfunding-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Hedera crowdfunding platform",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "node scripts/deploy.js",
+    "deploy:testnet": "node scripts/deploy.js",
+    "deploy:mainnet": "node scripts/deploy-mainnet.js",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "hedera",
+    "smart-contracts",
+    "solidity"
+  ],
+  "author": "Qriocity",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@hashgraph/sdk": "^2.40.0",
+    "dotenv": "^16.3.1"
+  }
+}
